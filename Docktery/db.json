@@ -1,0 +1,336 @@
+{
+  "doctors": [
+    {
+      "id": "ad75",
+      "name": "Dr Nazir",
+      "dept": "Cardiologist",
+      "city": "Lahore",
+      "availability": "10am - 2pm",
+      "pic": "./images/Dr Nazir.PNG",
+      "times": "10am,11am,12pm,1pm,2pm"
+    },
+    {
+      "id": "3730",
+      "name": "Dr Ayesha",
+      "dept": "Dermatologist",
+      "city": "Islamabad",
+      "availability": "2pm - 4pm",
+      "pic": "./images/Dr Ayesha.jpg",
+      "times": "2pm,3pm,4pm"
+    },
+    {
+      "id": "c30f",
+      "name": "Dr Sara",
+      "dept": "Neurologist",
+      "city": "Lahore",
+      "availability": "10am - 12pm",
+      "pic": "./images/Dr sara.jpg",
+      "times": "10am,11am,12pm"
+    },
+    {
+      "id": "aa2b",
+      "name": "Dr Ahmed",
+      "dept": "Oncologist",
+      "city": "Lahore",
+      "availability": "10am - 2pm",
+      "pic": "./images/Dr Ahmed.JPG",
+      "times": "10am,11am,12pm,1pm,2pm"
+    },
+    {
+      "id": "0dd7",
+      "name": "Dr Imran",
+      "dept": "Gastroenterologist",
+      "city": "Karachi",
+      "availability": "5pm - 9pm",
+      "pic": "./images/Dr Imran.jpg",
+      "times": "5pm,6pm,7pm,8pm,9pm"
+    },
+    {
+      "id": "a893",
+      "name": "Dr Sarwar",
+      "dept": "Neurosurgeon",
+      "city": "Karachi",
+      "availability": "1pm - 5pm",
+      "pic": "./images/Dr Sarwar.PNG",
+      "times": "1pm,2pm,3pm,4pm,5pm"
+    },
+    {
+      "id": "df94",
+      "name": "Dr Shaheryar",
+      "dept": "Psychiatrist",
+      "city": "Bahawalpur",
+      "availability": "9am - 1pm",
+      "pic": "./images/Dr Shahryar.PNG",
+      "times": "9am,10am,11am,12pm,1pm"
+    },
+    {
+      "id": "376c",
+      "name": "Dr Usman",
+      "dept": "Radiologist",
+      "city": "Karachi",
+      "availability": "8am - 7pm",
+      "pic": "./images/Dr Usman.PNG",
+      "times": "8am,9am,10am,11am,12pm,1pm,2pm,3pm,4pm,5pm,6pm,7pm"
+    },
+    {
+      "id": "6104",
+      "name": "Dr Kamran",
+      "dept": "Hematologist",
+      "city": "Lahore",
+      "availability": "11am - 5pm",
+      "pic": "./images/Dr Kamran.jpg",
+      "times": "11am,12pm,1pm,2pm,3pm,4pm,5pm"
+    },
+    {
+      "id": "7172",
+      "name": "Dr Khalid",
+      "dept": "Nephrologist",
+      "city": "Multan",
+      "availability": "1pm - 8pm",
+      "pic": "./images/Dr Khalid.PNG",
+      "times": "1pm,2pm,3pm,4pm,5pm,6pm,7pm,8pm"
+    },
+    {
+      "id": "4fad",
+      "name": "Dr Asma",
+      "dept": "ENT",
+      "city": "Lahore",
+      "availability": "10am - 8pm",
+      "pic": "./images/Dr Asma.PNG",
+      "times": "10am,11am,12pm,1pm,2pm,3pm,4pm,5pm,6pm,7pm,8pm"
+    },
+    {
+      "id": "4ef0",
+      "name": "Dr Sheraz",
+      "dept": "Pathologist",
+      "city": "Bahawalpur",
+      "availability": "11am - 9pm",
+      "pic": "./images/Dr Sheraz.PNG",
+      "times": "11am,12pm,1pm,2pm,3pm,4pm,5pm,6pm,7pm,8pm,9pm"
+    },
+    {
+      "id": "0274",
+      "name": "Dr Alia",
+      "dept": "Pediatrician",
+      "city": "Islamabad",
+      "availability": "10am-12am",
+      "pic": "./images/Dr Alia.PNG",
+      "times": ""
+    },
+    {
+      "id": "a269",
+      "name": "Dr Afzal",
+      "dept": "ENT",
+      "city": "Bahawalpur",
+      "availability": "10am - 12am",
+      "pic": "./images/Dr Afzal.PNG",
+      "times": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "a001",
+      "patient": "Fatima",
+      "phone": "03001234567",
+      "email": "fatima@gmail.com",
+      "doctor": "Dr Ayesha",
+      "dept": "Dermatologist",
+      "city": "Islamabad",
+      "date": "2026-01-31",
+      "time": "2pm",
+      "issue": "Skin rash and itching"
+    },
+    {
+      "id": "a002",
+      "patient": "Ayesha",
+      "phone": "03019876543",
+      "email": "ayesha@mail.com",
+      "doctor": "Dr Ayesha",
+      "dept": "Dermatologist",
+      "city": "Islamabad",
+      "date": "2026-02-02",
+      "time": "3pm",
+      "issue": "Acne problem"
+    },
+    {
+      "id": "a003",
+      "patient": "Ali",
+      "phone": "03112223344",
+      "email": "ali@mail.com",
+      "doctor": "Dr Nazir",
+      "dept": "Cardiologist",
+      "city": "Lahore",
+      "date": "2026-02-01",
+      "time": "10am",
+      "issue": "Chest pain"
+    },
+    {
+      "id": "a004",
+      "patient": "Hassan",
+      "phone": "03215556677",
+      "email": "hassan@mail.com",
+      "doctor": "Dr Nazir",
+      "dept": "Cardiologist",
+      "city": "Lahore",
+      "date": "2026-02-03",
+      "time": "12pm",
+      "issue": "High blood pressure"
+    },
+    {
+      "id": "a005",
+      "patient": "Sara",
+      "phone": "03014445566",
+      "email": "sara@mail.com",
+      "doctor": "Dr Sara",
+      "dept": "Neurologist",
+      "city": "Lahore",
+      "date": "2026-02-04",
+      "time": "10am",
+      "issue": "Migraine headaches"
+    },
+    {
+      "id": "a006",
+      "patient": "Usman",
+      "phone": "03137778899",
+      "email": "usman@mail.com",
+      "doctor": "Dr Sara",
+      "dept": "Neurologist",
+      "city": "Lahore",
+      "date": "2026-02-06",
+      "time": "11am",
+      "issue": "Nerve pain"
+    },
+    {
+      "id": "a007",
+      "patient": "Zain",
+      "phone": "03006667788",
+      "email": "zain@mail.com",
+      "doctor": "Dr Ahmed",
+      "dept": "Oncologist",
+      "city": "Lahore",
+      "date": "2026-02-01",
+      "time": "1pm",
+      "issue": "Cancer follow-up"
+    },
+    {
+      "id": "a008",
+      "patient": "Maryam",
+      "phone": "03224446688",
+      "email": "maryam@mail.com",
+      "doctor": "Dr Ahmed",
+      "dept": "Oncologist",
+      "city": "Lahore",
+      "date": "2026-02-05",
+      "time": "2pm",
+      "issue": "Chemotherapy consultation"
+    },
+    {
+      "id": "a009",
+      "patient": "Bilal",
+      "phone": "03110002233",
+      "email": "bilal@mail.com",
+      "doctor": "Dr Imran",
+      "dept": "Gastroenterologist",
+      "city": "Karachi",
+      "date": "2026-02-02",
+      "time": "6pm",
+      "issue": "Stomach pain"
+    },
+    {
+      "id": "a010",
+      "patient": "Kiran",
+      "phone": "03005554433",
+      "email": "kiran@mail.com",
+      "doctor": "Dr Imran",
+      "dept": "Gastroenterologist",
+      "city": "Karachi",
+      "date": "2026-02-04",
+      "time": "8pm",
+      "issue": "Digestive issues"
+    },
+    {
+      "id": "a013",
+      "patient": "Hamza",
+      "phone": "03009998877",
+      "email": "hamza@mail.com",
+      "doctor": "Dr Sarwar",
+      "dept": "Neurosurgeon",
+      "city": "Karachi",
+      "date": "2026-02-02",
+      "time": "2pm",
+      "issue": "Spinal issue"
+    },
+    {
+      "id": "a014",
+      "patient": "Sana",
+      "phone": "03112229988",
+      "email": "sana@mail.com",
+      "doctor": "Dr Sarwar",
+      "dept": "Neurosurgeon",
+      "city": "Karachi",
+      "date": "2026-02-06",
+      "time": "4pm",
+      "issue": "Back surgery follow-up"
+    },
+    {
+      "id": "a015",
+      "patient": "Imran",
+      "phone": "03007776655",
+      "email": "imran@mail.com",
+      "doctor": "Dr Shaheryar",
+      "dept": "Psychiatrist",
+      "city": "Bahawalpur",
+      "date": "2026-02-01",
+      "time": "9am",
+      "issue": "Anxiety disorder"
+    },
+    {
+      "id": "a016",
+      "patient": "Hina",
+      "phone": "03214445566",
+      "email": "hina@mail.com",
+      "doctor": "Dr Shaheryar",
+      "dept": "Psychiatrist",
+      "city": "Bahawalpur",
+      "date": "2026-02-05",
+      "time": "12pm",
+      "issue": "Depression counseling"
+    },
+    {
+      "id": "a017",
+      "patient": "Farhan",
+      "phone": "03005553322",
+      "email": "farhan@mail.com",
+      "doctor": "Dr Usman",
+      "dept": "Radiologist",
+      "city": "Karachi",
+      "date": "2026-02-02",
+      "time": "9am",
+      "issue": "MRI scan"
+    },
+    {
+      "id": "a018",
+      "patient": "Rabia",
+      "phone": "03119990011",
+      "email": "rabia@mail.com",
+      "doctor": "Dr Usman",
+      "dept": "Radiologist",
+      "city": "Karachi",
+      "date": "2026-02-04",
+      "time": "3pm",
+      "issue": "CT scan"
+    },
+    {
+      "id": "a020",
+      "patient": "Iqra",
+      "phone": "03225556677",
+      "email": "iqra@mail.com",
+      "doctor": "Dr Kamran",
+      "dept": "Hematologist",
+      "city": "Lahore",
+      "date": "2026-02-06",
+      "time": "4pm",
+      "issue": "Anemia"
+    }
+  ]
+}

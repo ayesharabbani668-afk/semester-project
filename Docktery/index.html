@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOCTERY</title>
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Icons -->
+  <script src="https://kit.fontawesome.com/c1df782baf.js"></script>
+  <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/2.1.0/uicons-thin-rounded/css/uicons-thin-rounded.css'>
+  <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/2.1.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+
+
+  <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="images/logo2.png" height="50">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Service</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <a href="#booked-appointments" class="btn btn-primary ms-lg-3">Booked Appointments</a>
+      <a href="#bookbtn" class="btn btn-primary ms-lg-3">Make Appointment</a>
+      <a href="#" class="btn btn-primary ms-lg-3" id="signInBtn">Sign In</a>
+
+
+
+<span id="userInfo" class="ms-lg-3 d-none">
+  Welcome, <span id="userRole"></span> | 
+  <button class="btn btn-primary btn-sm" id="logoutBtn">Logout</button>
+</span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="container py-5 mt-5">
+  <div class="row align-items-center">
+    <div class="col-md-6 reveal-left">
+      <h2 class="fw-bold mt-3">We take care of our <br> Patients' Health</h2>
+      <p class="text-muted mt-3">We are committed to providing compassionate care and advanced medical solutions to every patient. Our team of experienced doctors and staff ensure your health is always our top priority. Experience world-class facilities, personalized treatment, and a caring environment designed for your well-being.</p>
+      <a href="#about" class="btn btn-primary mt-3">Read More</a>
+    </div>
+    <div class="col-md-6 text-center reveal-right">
+      <img src="images/hero2.png" class="img-fluid">
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="py-5 bg-light" id="services">
+  <div class="container text-center">
+    <h1>Services</h1>
+    <br>
+    <br>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="p-4 bg-white rounded shadow-sm feature-card">
+          <i class="fi fi-tr-hands-heart fs-1 text-primary"></i>
+          
+          <h4 class="mt-3">Quality & Safety</h4>
+          <p class="text-muted">We uphold the highest standards in medical care to ensure your safety and well-being.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="p-4 bg-white rounded shadow-sm feature-card">
+          <i class="fi fi-rr-doctor fs-1 text-primary"></i>
+          <h4 class="mt-3">Professional Doctors</h4>
+          <p class="text-muted">Our expert doctors bring world-class experience and dedication to every patient.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="p-4 bg-white rounded shadow-sm feature-card">
+          <i class="fi fi-tr-user-md fs-1 text-primary"></i>
+          <h4 class="mt-3">Advanced Care</h4>
+          <p class="text-muted">We use cutting-edge technology and treatments to deliver exceptional healthcare.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ABOUT -->
+<section id="about" class="container py-5">
+  <div class="text-center mb-4 reveal">
+    <h2>About Us</h2>
+  </div>
+  <div class="row align-items-center">
+    <div class="col-md-6 reveal-left">
+      <img src="images/Abt Section.png" class="img-fluid">
+    </div>
+    <div class="col-md-6 reveal-right">
+      <h3 class="fw-bold">We're setting standards…</h3>
+      <p class="mt-3 text-muted">We are committed to providing exceptional healthcare with compassion and expertise. Our state-of-the-art facilities and skilled medical team ensure that every patient receives personalized care. From routine check-ups to advanced treatments, we strive to make your health our top priority.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- DOCTOR CARDS -->
+<section class="container py-5" id="bookbtn">
+  <h2 class="mb-4 fw-bold text-center reveal">Available Doctors</h2>
+  <div class="d-flex justify-content-center align-items-end mb-3">
+    <div class="me-4">
+      <label for="doctorFilter" class="form-label">Filter by Speciality:</label>
+      <select id="doctorFilter" class="form-select" style="width: 200px;"></select>
+    </div>
+    <div>
+      <label for="cityFilter" class="form-label">Filter by City:</label>
+      <select id="cityFilter" class="form-select" style="width: 200px;"></select>
+    </div>
+  </div>
+  <div class="row g-4">
+  </div>
+</section>
+
+
+
+
+
+
+<!-- APPOINTMENT FORM -->
+<section id="appointment-form" class="py-5" style="display:none;">
+  <div class="formbold-form-wrapper mx-auto">
+    <h2 class="text-center mb-4">Book an Appointment</h2>
+    <form id="appointmentForm">
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">Patient Name</label>
+          <input type="text" class="form-control" id="patientName" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Phone Number</label>
+          <input type="tel" class="form-control" id="phone" required>
+        </div>
+      </div>
+      <div class="row g-3 mt-2">
+        <div class="col-md-6">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-control" id="email" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Gender</label>
+          <select class="form-select">
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+      <div class="row g-3 mt-2">
+        <div class="col-md-6">
+          <label class="form-label">Speciality</label>
+          <input type="text" class="form-control" id="deptField" readonly>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Doctor</label>
+          <input type="text" class="form-control" id="doctorField" readonly>
+        </div>
+      </div>
+      <div class="row g-3 mt-2">
+        <div class="col-md-6">
+          <label class="form-label">Appointment Date</label>
+          <input type="date" class="form-control" id="date" required>
+        </div>
+          
+        <div class="col-md-6">
+          <label class="form-label">Appointment Time</label>
+          <select class="form-select" id="timeField" required></select>
+        </div>
+      </div>
+      <div class="mt-3">
+        <label class="form-label">Describe Patient Issue</label>
+        
+        <input type="text" class="form-control" id="issue" required>
+      </div>
+      <div class="d-flex gap-2 mt-4">
+        <button type="submit" class="btn btn-success flex-grow-1">Book Appointment</button>
+        <button type="reset" class="btn btn-outline-secondary flex-grow-1">Reset</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+<!-- Add Doctor Button (only visible to admin) -->
+<div class="text-center mt-4" id="addDoctorBtnContainer">
+<button class="btn btn-primary" id="addDoctorBtn">Add New Doctor</button>
+</div>
+          
+
+<div id="addDoctorForm" class="mt-4" style="display:none;">
+  <div class="formbold-form-wrapper mx-auto" style="max-width: 500px; margin: 40px auto;">
+    <h3 class="text-center mb-4">Add New Doctor</h3>
+    <form id="doctorForm">
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">Doctor Name</label>
+          <input type="text" class="form-control" id="doctorName" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Speciality</label>
+          <input type="text" class="form-control" id="doctorDept" required>
+        </div>
+      </div>
+      <div class="mt-3">
+        <label class="form-label">City</label>
+        <input type="text" class="form-control" id="doctorCity" required>
+      </div>
+      <div class="mt-3">
+        <label class="form-label">Availability</label>
+        <input type="text" class="form-control" id="doctorAvailability" placeholder="e.g., 10am – 2pm" required>
+      </div>
+      <div class="mt-3">
+        <label class="form-label">Doctor Picture</label>
+        <input type="file" class="form-control" id="doctorPic" accept="image/*" required>
+      </div>
+      <div class="d-flex gap-2 mt-4">
+        <button type="submit" class="btn btn-success flex-grow-1">Add Doctor</button>
+        <button type="button" class="btn btn-outline-secondary flex-grow-1" id="cancelAddDoctor">Cancel</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+<!-- BOOKED APPOINTMENTS -->
+<section id="booked-appointments" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold">Booked Appointments</h2>
+    
+    <div class="mb-3 text-center d-flex justify-content-center gap-3 flex-wrap">
+  <div class="filter-group">
+    <label for="appointmentFilter" class="form-label">Filter by Speciality:</label>
+    <select id="appointmentFilter" class="form-select" style="width: 250px;"></select>
+  </div>
+
+  <div class="filter-group">
+    <label for="appointmentCityFilter" class="form-label">Filter by City:</label>
+    <select id="appointmentCityFilter" class="form-select" style="width: 250px;"></select>
+  </div>
+</div>
+
+</div>
+
+    <div class="table-responsive px-5">
+      <table class="table table-bordered">
+        <thead class="table-primary">
+<tr>
+  <th>Patient</th>
+  <th>Doctor</th>
+  <th>Speciality</th>
+  <th>City</th>
+  <th>Date</th>
+  <th>Time</th>
+  <th>Issue</th>
+  <th class="admin-only">Action</th>
+</tr>
+
+</thead>
+
+        <tbody id="appointmentsList"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- REVIEWS -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4 reveal">Our Patients Reviews</h2>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="review-box">
+          <img src="./images/Ayesha.PNG" alt="Ayesha">
+          <h5 class="mt-3">Ayesha</h5>
+          <p class="mt-2 text-muted">The doctors were extremely professional and attentive. I felt cared for every step of the way.…</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="review-box">
+          <img src="images/Zainab.PNG" alt="Zainab">
+          <h5 class="mt-3">Zainab</h5>
+          <p class="mt-2 text-muted">Amazing hospital with state-of-the-art facilities. The staff made my visit comfortable and stress-free.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="review-box">
+          <img src="images/Ahmed.PNG" alt="Ahmed">
+          <h5 class="mt-3">Ahmed</h5>
+          <p class="mt-2 text-muted">Highly recommend! Friendly team, quick service, and truly dedicated to patient care.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Login Modal -->
+<div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="loginModalLabel">Sign In</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="loginForm">
+          <div class="mb-3">
+            <label for="username" class="form-label">Username</label>
+            <input type="text" class="form-control" id="username" required>
+          </div>
+          <div class="mb-3">
+            <label for="password" class="form-label">Password</label>
+            <input type="password" class="form-control" id="password" required>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Sign In</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- JS -->
+<script src="./js/main.js"></script>
+<script src="./js/appointment.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,349 @@
+
+:root {
+    --main: #2ec8a6;
+    --accent: #f8a803;
+    --dark: #4A5764;
+    --light: #f8f9fa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+    transition: .25s ease;
+}
+
+body {
+    background: #fff;
+    overflow-x: hidden;
+    background-image: url("../images/backgroung-pattern-1.png");
+    
+}
+
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+}
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-40px);
+}
+.reveal-left.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+.reveal-right {
+    opacity: 0;
+    transform: translateX(40px);
+}
+.reveal-right.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+.scale-in {
+    transform: scale(.95);
+    opacity: 0;
+}
+.scale-in.active {
+    transform: scale(1);
+    opacity: 1;
+}
+
+
+.nav-link {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: var(--dark);
+}
+.nav-link:hover {
+    color: var(--main);
+}
+
+.btn-primary {
+    background: var(--main);
+    border-color: var(--main);
+}
+.btn-primary:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+}
+
+
+#home img {
+    animation: floatUp 3.5s ease-in-out infinite;
+}
+@keyframes floatUp {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+}
+
+
+.feature-card {
+    position: relative;
+    overflow: hidden;
+}
+.feature-card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255,255,255,.4), transparent);
+    transition: .6s;
+}
+.feature-card:hover::after {
+    left: 100%;
+    
+}
+.feature-card:hover {
+    transform: translateY(-6px);
+    
+}
+
+
+
+.service-box {
+    border-radius: 14px;
+    transition: .4s ease;
+}
+.service-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+
+.review-box {
+    border-radius: 14px;
+    background: #fff;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    transition: .4s ease;
+}
+.review-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.15);
+}
+.review-box img {
+    transition: .4s ease;
+}
+.review-box:hover img {
+    transform: scale(1.1);
+}
+
+
+@media (max-width: 768px) {
+    h2, h3 {
+        text-align: center;
+    }
+}
+
+  body { 
+    background: #f5f7fa; 
+    font-family: Arial, sans-serif; 
+    background-image: url(../images/backgroung-pattern-1.png);
+    padding-top: 80px;
+  }
+
+  
+  .doctor-card { 
+    border-radius: 12px; 
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05); 
+    text-align: center; 
+    padding: 15px; 
+    background: white; 
+    transition: all 0.3s ease; 
+    cursor: pointer;
+  }
+  .doctor-card:hover { 
+    transform: translateY(-6px); 
+  }
+  .doctor-card h5 { font-weight: 700; margin-bottom: 5px; }
+  .doctor-card p { margin: 5px 0; color: #555; }
+  .doctor-card img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; }
+
+
+  #doctorsRow {
+  overflow-x: auto;
+  display: flex;
+  gap: 10px;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+#doctorsRow::-webkit-scrollbar {
+  display: none;
+}
+
+.doctor-card {
+  flex: 0 0 auto;
+  width: 260px;
+  transition: transform 0.3s ease;
+  will-change: transform;
+}
+
+
+  
+  #appointment-form { display: none; margin: 40px auto; max-width: 600px; }
+  .formbold-form-wrapper {
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    padding: 30px;
+    transition: all 0.3s ease;
+  }
+  .formbold-form-wrapper:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+  }
+  .form-control:focus, .form-select:focus {
+    border-color: #28a745;
+    box-shadow: 0 0 5px rgba(40, 167, 69, 0.3);
+  }
+  .btn-success {
+    background-color: #28a745;
+    border: none;
+    transition: all 0.3s ease;
+  }
+  .btn-success:hover {
+    background-color: #218838;
+  }
+
+  #appointment-form {
+  display: none;
+}
+
+#appointment-form {
+      scroll-margin-top: 90px;
+    }
+
+
+    .modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 600px;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+.formbold-form-wrapper {
+  border: 2px solid var(--main);
+  box-shadow: 0 6px 20px rgba(46, 200, 166, 0.2); 
+}
+
+
+.formbold-form-wrapper .form-label {
+  color: var(--dark);
+  font-weight: 600;
+}
+
+
+.formbold-form-wrapper .form-control:focus,
+.formbold-form-wrapper .form-select:focus {
+  border-color: var(--main);
+  box-shadow: 0 0 5px rgba(46, 200, 166, 0.5); 
+}
+
+
+.formbold-form-wrapper .btn-success {
+  background: var(--main);
+  border-color: var(--main);
+  color: white;
+  transition: all 0.3s ease;
+}
+.formbold-form-wrapper .btn-success:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+
+.formbold-form-wrapper .btn-outline-secondary {
+  border-color: var(--dark);
+  color: var(--dark);
+  transition: all 0.3s ease;
+}
+.formbold-form-wrapper .btn-outline-secondary:hover {
+  background: var(--light);
+  border-color: var(--main);
+  color: var(--main);
+}
+
+
+.formbold-form-wrapper h3 {
+  color: var(--main);
+  font-weight: 700;
+}
+
+
+
+
+
+
+.review-box {
+    border-radius: 14px;
+    background: #fff;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    transition: .4s ease;
+    min-height: 320px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.review-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.15);
+}
+.review-box img {
+    width: 120px; 
+    height: 120px; 
+    border-radius: 50%; 
+    object-fit: cover; 
+    transition: .4s ease;
+}
+.review-box:hover img {
+    transform: scale(1.1);
+}
